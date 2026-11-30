@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="30" fill="#fff4df"/>
+  <rect x="14" y="14" width="100" height="100" rx="18" fill="#fffdf7" stroke="#f1d9b0" stroke-width="3"/>
+  <!-- grid -->
+  <g stroke="#3a2e5c" stroke-width="5" stroke-linecap="round">
+    <path d="M48 26 V102"/>
+    <path d="M80 26 V102"/>
+    <path d="M26 48 H102"/>
+    <path d="M26 80 H102"/>
+  </g>
+  <!-- blue pieces -->
+  <circle cx="96" cy="32" r="10" fill="#5ab4ff" stroke="#2f7fd0" stroke-width="3"/>
+  <circle cx="32" cy="96" r="10" fill="#5ab4ff" stroke="#2f7fd0" stroke-width="3"/>
+  <!-- red winning line -->
+  <circle cx="32" cy="32" r="10" fill="#ff6b7d" stroke="#d6455a" stroke-width="3"/>
+  <circle cx="64" cy="64" r="10" fill="#ff6b7d" stroke="#d6455a" stroke-width="3"/>
+  <circle cx="96" cy="96" r="10" fill="#ff6b7d" stroke="#d6455a" stroke-width="3"/>
+  <path d="M24 24 L104 104" stroke="#ffc83d" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".5" r=".7">
+      <stop offset="0" stop-color="#1a1240"/>
+      <stop offset="1" stop-color="#07060f"/>
+    </radialGradient>
+    <g id="bug">
+      <path d="M-7 -3 L-11 -7 M-7 3 L-11 7 M7 -3 L11 -7 M7 3 L11 7" stroke="#5dff9a" stroke-width="2" stroke-linecap="round"/>
+      <ellipse rx="7" ry="5" fill="#5dff9a"/>
+      <circle cx="-2.5" cy="-1" r="1.4" fill="#07060f"/>
+      <circle cx="2.5" cy="-1" r="1.4" fill="#07060f"/>
+    </g>
+    <g id="bug2">
+      <path d="M-6 -3 L-10 -6 M-6 3 L-10 6 M6 -3 L10 -6 M6 3 L10 6" stroke="#ff3f5a" stroke-width="2" stroke-linecap="round"/>
+      <ellipse rx="6" ry="4.5" fill="#ff3f5a"/>
+    </g>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#bg)"/>
+  <!-- hex hive pattern -->
+  <g fill="none" stroke="#38f6ff" stroke-width="1.2" opacity=".18">
+    <path d="M20 10 l10 6 v12 l-10 6 -10 -6 v-12 Z"/>
+    <path d="M108 90 l10 6 v12 l-10 6 -10 -6 v-12 Z"/>
+    <path d="M108 10 l10 6 v12 l-10 6 -10 -6 v-12 Z"/>
+    <path d="M20 90 l10 6 v12 l-10 6 -10 -6 v-12 Z"/>
+  </g>
+  <!-- aura ring -->
+  <circle cx="64" cy="64" r="26" fill="#38f6ff" fill-opacity=".08" stroke="#38f6ff" stroke-width="4"/>
+  <circle cx="64" cy="64" r="36" fill="none" stroke="#38f6ff" stroke-width="1.5" stroke-dasharray="3 7" opacity=".6"/>
+  <!-- hero -->
+  <path d="M64 46 L76 64 L64 82 L52 64 Z" fill="#ff4fd8"/>
+  <path d="M64 46 L76 64 L64 64 Z" fill="#ff9be9"/>
+  <!-- orbiting shots -->
+  <circle cx="90" cy="64" r="4" fill="#ffd23f"/>
+  <circle cx="38" cy="64" r="4" fill="#ffd23f"/>
+  <!-- bugs -->
+  <use href="#bug" x="22" y="40" transform="rotate(30 22 40)"/>
+  <use href="#bug" x="104" y="44" transform="rotate(-40 104 44)"/>
+  <use href="#bug" x="98" y="104" transform="rotate(30 98 104)"/>
+  <use href="#bug" x="28" y="100" transform="rotate(-30 28 100)"/>
+  <use href="#bug2" x="64" y="16"/>
+  <use href="#bug2" x="64" y="114"/>
+  <use href="#bug2" x="14" y="70" transform="rotate(90 14 70)"/>
+  <use href="#bug2" x="114" y="74" transform="rotate(90 114 74)"/>
+</svg>

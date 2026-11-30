@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12002a"/>
+      <stop offset=".6" stop-color="#3a0a5c"/>
+      <stop offset="1" stop-color="#12002a"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd92e"/>
+      <stop offset="1" stop-color="#ff2ea6"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="128" height="128" rx="30"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="128" height="128" fill="url(#sky)"/>
+    <!-- sun with stripes -->
+    <circle cx="64" cy="62" r="30" fill="url(#sun)"/>
+    <g fill="#2a0545">
+      <rect x="30" y="58" width="68" height="3"/>
+      <rect x="30" y="66" width="68" height="4"/>
+      <rect x="30" y="75" width="68" height="5"/>
+    </g>
+    <!-- ground -->
+    <rect y="80" width="128" height="48" fill="#0a0018"/>
+    <path d="M0 80 H128" stroke="#ff2ea6" stroke-width="2.5"/>
+    <!-- grid -->
+    <g stroke="#ff2ea6" stroke-width="1.6" opacity=".55">
+      <path d="M0 92 H128 M0 106 H128"/>
+      <path d="M64 80 L-20 128 M64 80 L20 128 M64 80 L108 128 M64 80 L148 128"/>
+    </g>
+    <!-- road -->
+    <path d="M58 80 L70 80 L104 128 L24 128 Z" fill="#1b0636" stroke="#18e0ff" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M64 84 V128" stroke="#18e0ff" stroke-width="3" stroke-dasharray="6 6"/>
+    <!-- car -->
+    <g transform="translate(64 112)">
+      <path d="M-20 4 L-16 -8 Q-14 -12 -9 -12 H9 Q14 -12 16 -8 L20 4 Z" fill="#ff2ea6"/>
+      <path d="M-11 -11 L-8 -18 H8 L11 -11 Z" fill="#18e0ff" opacity=".9"/>
+      <rect x="-19" y="-3" width="7" height="3" rx="1" fill="#ffd92e"/>
+      <rect x="12" y="-3" width="7" height="3" rx="1" fill="#ffd92e"/>
+    </g>
+  </g>
+</svg>

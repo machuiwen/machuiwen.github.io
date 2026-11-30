@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd3ff"/>
+      <stop offset="1" stop-color="#4fa8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#bg)"/>
+  <!-- arms up, acting -->
+  <path d="M30 70 Q18 52 22 38" fill="none" stroke="#2a2140" stroke-width="7" stroke-linecap="round"/>
+  <path d="M74 70 Q86 52 82 38" fill="none" stroke="#2a2140" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="22" cy="36" r="6" fill="#ffd24a" stroke="#2a2140" stroke-width="4"/>
+  <circle cx="82" cy="36" r="6" fill="#ffd24a" stroke="#2a2140" stroke-width="4"/>
+  <!-- body -->
+  <path d="M30 128 Q30 90 52 88 Q74 90 74 128 Z" fill="#ff6b9a" stroke="#2a2140" stroke-width="5"/>
+  <!-- face -->
+  <circle cx="52" cy="70" r="24" fill="#ffd24a" stroke="#2a2140" stroke-width="5"/>
+  <circle cx="44" cy="66" r="3.6" fill="#2a2140"/>
+  <circle cx="60" cy="66" r="3.6" fill="#2a2140"/>
+  <path d="M42 76 Q52 86 62 76" fill="none" stroke="#2a2140" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="38" cy="75" r="4" fill="#ff8fb1" opacity=".8"/>
+  <circle cx="66" cy="75" r="4" fill="#ff8fb1" opacity=".8"/>
+  <!-- question bubble -->
+  <path d="M92 14 h20 a10 10 0 0 1 10 10 v20 a10 10 0 0 1 -10 10 h-10 l-10 9 l2 -9 a10 10 0 0 1 -12 -10 v-20 a10 10 0 0 1 10 -10 Z" fill="#fff" stroke="#2a2140" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M96 28 q0 -7 7 -7 q7 0 7 6.5 q0 4.5 -5 6.5 q-2 1 -2 4" fill="none" stroke="#ff6b9a" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="103" cy="45" r="3.2" fill="#ff6b9a"/>
+</svg>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>小游戏</title>
+<meta name="theme-color" content="#bfe6ff">
+<link rel="icon" href="/icons/three-in-a-row.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Space+Grotesk:wght@700&family=ZCOOL+KuaiLe&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    display: flex; min-height: 100vh;
+    font-family: 'PingFang SC', system-ui, sans-serif;
+    background: #0b0818;
+  }
+  .door {
+    flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 18px; padding: 40px 16px; text-decoration: none; position: relative; overflow: hidden;
+    transition: flex .4s ease;
+  }
+  .door:hover { flex: 1.25; }
+  .door:focus-visible { outline: 4px solid #fff; outline-offset: -10px; }
+
+  .kids { background: linear-gradient(180deg, #bfe6ff, #fff1d6); color: #3a2e5c; }
+  .grown { background: radial-gradient(700px 400px at 50% 0%, rgba(255, 46, 166, .25), transparent 70%), #0b0818; color: #efeaff; }
+
+  .icons { display: flex; }
+  .icons img { width: 86px; height: 86px; border-radius: 22px; margin: 0 -8px; transition: transform .3s; }
+  .kids .icons img { box-shadow: 0 6px 0 rgba(58, 46, 92, .15); }
+  .grown .icons img { box-shadow: 0 6px 24px -6px rgba(255, 46, 166, .6); }
+  .icons img:nth-child(1) { transform: rotate(-10deg) translateY(6px); }
+  .icons img:nth-child(2) { transform: translateY(-6px); z-index: 1; }
+  .icons img:nth-child(3) { transform: rotate(10deg) translateY(6px); }
+  .door:hover .icons img:nth-child(1) { transform: rotate(-16deg) translate(-8px, 4px); }
+  .door:hover .icons img:nth-child(2) { transform: translateY(-14px) scale(1.06); }
+  .door:hover .icons img:nth-child(3) { transform: rotate(16deg) translate(8px, 4px); }
+
+  .title { font-size: clamp(40px, 7vw, 64px); line-height: 1; }
+  .kids .title { font-family: 'ZCOOL KuaiLe', sans-serif; color: #ff6b9a; text-shadow: 3px 3px 0 #fff; }
+  .grown .title {
+    font-weight: 700;
+    background: linear-gradient(90deg, #ff2ea6, #ffd23f 50%, #38f6ff);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .en { font-size: 18px; opacity: .65; }
+  .kids .en { font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+  .grown .en { font-family: 'Space Grotesk', sans-serif; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; font-size: 14px; }
+
+  @media (max-width: 700px) {
+    body { flex-direction: column; }
+    .door { padding: 36px 16px; }
+    .door:hover { flex: 1; }
+    .icons img { width: 70px; height: 70px; border-radius: 18px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+  <a class="door kids" href="/kids/">
+    <span class="icons" aria-hidden="true">
+      <img src="/icons/charades.svg" alt="">
+      <img src="/icons/skip-count.svg" alt="">
+      <img src="/icons/three-in-a-row.svg" alt="">
+    </span>
+    <span class="title">小朋友</span>
+    <span class="en">Kids</span>
+  </a>
+  <a class="door grown" href="/grown-ups/">
+    <span class="icons" aria-hidden="true">
+      <img src="/icons/neon-racer.svg" alt="">
+      <img src="/icons/card-spire.svg" alt="">
+      <img src="/icons/swarm-survivor.svg" alt="">
+    </span>
+    <span class="title">大人</span>
+    <span class="en">Grown-ups</span>
+  </a>
+</body>
+</html>

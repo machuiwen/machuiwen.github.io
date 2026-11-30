@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d7bff"/>
+      <stop offset="1" stop-color="#2a4bb8"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#bg)"/>
+  <!-- antenna -->
+  <rect x="60" y="14" width="8" height="18" rx="3" fill="#ffcf4a"/>
+  <circle cx="64" cy="14" r="7" fill="#ff74ad" stroke="#23305e" stroke-width="3"/>
+  <!-- head -->
+  <rect x="24" y="30" width="80" height="62" rx="20" fill="#5ec8ff" stroke="#23305e" stroke-width="4"/>
+  <rect x="34" y="44" width="60" height="30" rx="14" fill="#0b1020"/>
+  <circle cx="50" cy="59" r="7" fill="#4ff2ff"/>
+  <circle cx="78" cy="59" r="7" fill="#4ff2ff"/>
+  <!-- ears -->
+  <rect x="14" y="50" width="12" height="22" rx="4" fill="#ffcf4a" stroke="#23305e" stroke-width="3"/>
+  <rect x="102" y="50" width="12" height="22" rx="4" fill="#ffcf4a" stroke="#23305e" stroke-width="3"/>
+  <!-- mouth / jaw -->
+  <rect x="44" y="96" width="40" height="14" rx="5" fill="#ffcf4a" stroke="#23305e" stroke-width="3"/>
+  <path d="M54 96 V110 M64 96 V110 M74 96 V110" stroke="#23305e" stroke-width="2.5"/>
+  <!-- crosshair -->
+  <g stroke="#ff74ad" stroke-width="4" stroke-linecap="round" fill="none">
+    <circle cx="96" cy="98" r="15" fill="#fff" fill-opacity=".9"/>
+    <path d="M96 78 V88 M96 108 V118 M76 98 H86 M106 98 H116"/>
+  </g>
+  <circle cx="96" cy="98" r="3.5" fill="#ff74ad"/>
+</svg>

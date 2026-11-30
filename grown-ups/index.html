@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>大人的游戏</title>
+<meta name="theme-color" content="#0b0818">
+<link rel="icon" href="/icons/swarm-survivor.svg">
+<link rel="apple-touch-icon" href="/icons/grown-ups-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0818;
+    --text: #efeaff;
+    --dim: #9a93b8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh;
+    font-family: 'Space Grotesk', 'PingFang SC', system-ui, sans-serif;
+    color: var(--text);
+    background:
+      radial-gradient(900px 500px at 15% -10%, rgba(255, 46, 166, .18), transparent 60%),
+      radial-gradient(800px 500px at 100% 20%, rgba(56, 246, 255, .12), transparent 60%),
+      var(--bg);
+    background-attachment: fixed;
+    overflow-x: hidden;
+  }
+  /* faint grid floor */
+  body::before {
+    content: ''; position: fixed; inset: 0; pointer-events: none;
+    background-image: linear-gradient(rgba(255, 255, 255, .035) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(255, 255, 255, .035) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: linear-gradient(180deg, transparent, #000 40%, #000 70%, transparent);
+  }
+
+  main { position: relative; max-width: 960px; margin: 0 auto; padding: 56px 16px 48px; }
+  header { margin-bottom: 36px; }
+  .kicker { font-size: 13px; letter-spacing: .3em; text-transform: uppercase; color: var(--dim); margin: 0 0 10px; }
+  h1 {
+    margin: 0; font-size: clamp(36px, 7vw, 56px); font-weight: 700; letter-spacing: -.01em;
+    background: linear-gradient(90deg, #ff2ea6, #ffd23f 50%, #38f6ff);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .sub { margin: 10px 0 0; color: var(--dim); font-size: 16px; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 18px; }
+
+  .card {
+    position: relative; display: flex; gap: 18px; align-items: center;
+    padding: 18px; border-radius: 22px; text-decoration: none; color: var(--text);
+    background: linear-gradient(160deg, rgba(255, 255, 255, .06), rgba(255, 255, 255, .02));
+    border: 1px solid rgba(255, 255, 255, .09);
+    transition: transform .25s, border-color .25s, box-shadow .25s;
+    animation: rise .6s ease-out both; animation-delay: calc(var(--i) * 80ms);
+    overflow: hidden;
+  }
+  .card::after {
+    content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+    background: radial-gradient(300px 120px at 0% 50%, var(--c), transparent 70%);
+    opacity: .10; transition: opacity .25s;
+  }
+  .card:hover, .card:focus-visible {
+    transform: translateY(-3px);
+    border-color: var(--c);
+    box-shadow: 0 0 0 1px var(--c), 0 12px 40px -10px var(--c);
+    outline: none;
+  }
+  .card:hover::after, .card:focus-visible::after { opacity: .22; }
+  @keyframes rise { from { opacity: 0; transform: translateY(16px); } }
+
+  .icon { flex: none; width: 92px; height: 92px; border-radius: 22px; box-shadow: 0 6px 24px -6px var(--c); }
+  .text { display: flex; flex-direction: column; min-width: 0; }
+  .name { font-size: 22px; font-weight: 700; font-family: 'PingFang SC', system-ui, sans-serif; }
+  .en { font-size: 14px; color: var(--c); font-weight: 500; margin-top: 2px; }
+  .desc { font-size: 14px; color: var(--dim); margin-top: 8px; line-height: 1.5; font-family: 'PingFang SC', system-ui, sans-serif; }
+
+  footer { margin-top: 44px; font-size: 14px; }
+  footer a { color: var(--dim); text-decoration: none; }
+  footer a:hover { color: var(--text); }
+
+  @media (max-width: 480px) {
+    main { padding-top: 36px; }
+    .icon { width: 72px; height: 72px; border-radius: 18px; }
+    .name { font-size: 19px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">Games for grown-ups</p>
+    <h1>大人的游戏</h1>
+    <p class="sub">都在浏览器里玩，电脑、iPad、手机都可以。</p>
+  </header>
+  <div class="grid" id="apps"></div>
+  <footer><a href="/kids/">← 小朋友的游戏</a></footer>
+</main>
+<script src="/apps.js"></script>
+<script>renderApps('grownups', 'apps');</script>
+</body>
+</html>
