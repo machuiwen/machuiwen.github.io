@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="30" fill="#fff4df"/>
+  <!-- three fanned cards -->
+  <g stroke="#fff" stroke-width="5" stroke-linejoin="round">
+    <rect x="22" y="34" width="46" height="66" rx="9" fill="#2f7de1" transform="rotate(-18 45 100)"/>
+    <rect x="60" y="34" width="46" height="66" rx="9" fill="#2fa84f" transform="rotate(18 83 100)"/>
+    <rect x="41" y="24" width="46" height="66" rx="9" fill="#e5484d"/>
+  </g>
+  <g fill="none" stroke="#d9c7a4" stroke-width="1.5" stroke-linejoin="round">
+    <rect x="22" y="34" width="46" height="66" rx="9" transform="rotate(-18 45 100)"/>
+    <rect x="60" y="34" width="46" height="66" rx="9" transform="rotate(18 83 100)"/>
+    <rect x="41" y="24" width="46" height="66" rx="9"/>
+  </g>
+  <text x="64" y="72" text-anchor="middle" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-weight="900" font-size="42" fill="#fff">7</text>
+  <path d="M100 96 l3.5 8 8.5 1 -6.3 5.8 1.8 8.4 -7.5 -4.3 -7.5 4.3 1.8 -8.4 -6.3 -5.8 8.5 -1z" fill="#f2b200" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>
