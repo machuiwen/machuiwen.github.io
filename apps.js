@@ -2,6 +2,7 @@
 // icon: file name in /icons. color: card color on the kids page, glow color on the grown-ups page.
 window.APPS = {
   kids: [
+    { name: '溪溪和 Pika 的奇妙探险', en: 'Riley &amp; Pika’s Adventures', desc: '选一座小岛，听故事、找线索', url: 'https://machuiwen.github.io/riley-pika/', icon: 'riley-pika.svg', color: '#139aba' },
     { name: '你演我猜', en: 'Charades', desc: '看图演一演，大家来猜', url: 'https://machuiwen.github.io/charades/', icon: 'charades.svg', color: '#4fa8f0' },
     { name: '跳跳数数', en: 'Skip Count', desc: '2、4、6、8，跳着数', url: 'https://machuiwen.github.io/skip-count/', icon: 'skip-count.svg', color: '#3cc4a0' },
     { name: '三子棋', en: 'Three in a Row', desc: '三个连成一条线就赢', url: 'https://machuiwen.github.io/three-in-a-row/', icon: 'three-in-a-row.svg', color: '#ff7b6b' },
